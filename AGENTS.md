@@ -79,6 +79,13 @@ para baixo, x só até 900**. O Nolan recusa o que invadir: redesenhe, não cont
 [formatos/reels-avatar.md](formatos/reels-avatar.md) é um perfil à parte: aceita cena ilustrada
 pronta (HyperFrames, Blender). 3D/rotação só no objeto ilustrativo. Não estenda aos outros formatos.
 
+## Efeitos sonoros
+
+- Os principais: `uv run python scripts/baixar_sons_pixabay.py` troca os 7 que vêm no kit pelos do
+  Pixabay (só na sua máquina; não suba esses arquivos para repositório público).
+- Precisou de outro som: **Cofre SFX**, <https://netdata.hilario.work/>, 320 sons CC0 com busca e
+  indicação de uso (leia o `SKILL.md` de lá). Baixe só o que o projeto usa.
+
 ## Ao mexer no código
 
 1. Valor novo vai para `marca/tokens.json`.

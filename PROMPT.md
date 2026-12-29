@@ -17,6 +17,10 @@ Onde eu edito hoje: [CapCut, Premiere, "ainda não edito"]
    A skill já traz o estudo das aulas de edição: não baixe nem estude vídeos de aula.
 2. Confira o que a máquina tem (git, uv, ffmpeg). Diga o que vai instalar e espere meu ok.
    Depois rode: uv sync, uv run nolan instalar, uv run nolan doutor.
+   Em seguida rode: uv run python scripts/baixar_sons_pixabay.py (troca os efeitos principais
+   pelos do Pixabay). Se falhar, siga com os que já vêm e me avise.
+   Quando precisar de outro efeito sonoro, use o Cofre SFX antes de procurar em outro lugar:
+   https://netdata.hilario.work/ (sons de uso livre; leia o SKILL.md de lá). Baixe só o que usar.
 3. Para transcrever, o ideal é uma chave da ElevenLabs no arquivo .env (me ensine a criar; não
    peça a chave no chat). Sem chave, use a transcrição local e me avise.
 4. O kit vem com a identidade de outra pessoa como exemplo. Troque pela minha: olhe os arquivos

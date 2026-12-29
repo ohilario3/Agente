@@ -132,6 +132,9 @@ meu-video`). O passo a passo de cada formato:
 
 ## Efeitos sonoros
 
+Para trocar os principais pelos do Pixabay: `uv run python scripts/baixar_sons_pixabay.py`. Mais sons:
+[Cofre SFX](https://netdata.hilario.work/).
+
 Os sons em `assets/sfx/` são CC0, do [SFX Kit](https://github.com/wyzowl/sfx-kit). Créditos:
 [assets/sfx/CREDITOS.md](assets/sfx/CREDITOS.md).
 
