@@ -1,0 +1,22 @@
+# Erros que a transcrição comete sempre, num canal de IA. Valem para a legenda
+# e para achar as âncoras do spec. `de` é expressão regular (sem diferenciar
+# maiúsculas); `para` é o texto certo. Só entra correção sem ambiguidade:
+# "cloud" sozinho pode ser nuvem mesmo, por isso só os compostos.
+correcoes:
+  - {de: '\bcloud[\s-]?code\b', para: 'Claude Code'}
+  - {de: '\bclaude[\s-]?code\b', para: 'Claude Code'}
+  - {de: '\bcloud\s+(opus|sonnet|haiku|fable)\b', para: 'Claude \1'}
+  - {de: '\bcl[aá]udio\s+(code|opus|sonnet|haiku)\b', para: 'Claude \1'}
+  - {de: '\bcloud\s+(desktop|ai|api|max|pro)\b', para: 'Claude \1'}
+  - {de: '\banthropic\b', para: 'Anthropic'}
+  - {de: '\bantrop(ic|ique)\b', para: 'Anthropic'}
+  - {de: '\bchat\s?gpt\b', para: 'ChatGPT'}
+  - {de: '\bopen\s?ai\b', para: 'OpenAI'}
+  - {de: '\bhey\s?gen\b', para: 'HeyGen'}
+  - {de: '\beleven\s?labs\b', para: 'ElevenLabs'}
+  - {de: '\bgit\s?hub\b', para: 'GitHub'}
+  - {de: '\bmcp\b', para: 'MCP'}
+  - {de: '\bmcps\b', para: 'MCPs'}
+  - {de: '\bllm\b', para: 'LLM'}
+  - {de: '\bllms\b', para: 'LLMs'}
+  - {de: '\bapis\b', para: 'APIs'}

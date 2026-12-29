@@ -1,0 +1,12 @@
+# Texto sempre com LF no repositório, para Mac e Windows lerem igual.
+* text=auto eol=lf
+*.wav binary
+*.mp3 binary
+*.mov binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.onnx binary
+*.cube text eol=lf

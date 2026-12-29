@@ -1,0 +1,23 @@
+# Ambiente Python: um por máquina (uv sync). Nunca vai para o git nem entre Mac e Windows.
+.venv/
+__pycache__/
+*.pyc
+
+# Modelos baixados na instalação (detector de rosto).
+assets/modelos/
+
+# Seus vídeos, marca crua e material de estudo ficam só na sua máquina.
+episodios/
+material-da-marca/
+estudo-edicao/
+
+# Clash Display: a licença não deixa redistribuir. `nolan instalar` baixa.
+assets/fontes/clash-display/*.otf
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Chaves de API (ElevenLabs): ficam só na máquina. Modelo em .env.exemplo.
+.env

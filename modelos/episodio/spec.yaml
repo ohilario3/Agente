@@ -1,0 +1,40 @@
+# O que acontece no vídeo, ancorado na FALA. Âncora = um trecho do que é dito,
+# comparado sem acento e sem pontuação (veja trabalho/fala.txt depois da
+# decupagem). Cada busca começa depois da anterior da mesma lista.
+#   em: "dois milhões"   entra quando isso é dito   (ou em_s: 12.5, tempo da linha)
+#   ate: "por ano"       sai depois disso           (ou ate_s / dura_s; padrão: fim da frase)
+#   passos_em: [...]     itens seguintes da lista/barras/eras, cada um na sua fala
+#   aceitar_contraste: true   só depois de OLHAR o quadro em saida/quadros/ e aprovar
+#                             um contraste abaixo de 4,5:1 que o QA mediu (vira aviso)
+#   destaque: alternativo     Elétrico Claro no lugar do Vermelho Turbo, quando o QA
+#                             disser que o fundo come o vermelho naquele gráfico
+# Componentes e props: docs/componentes.md.
+
+tag: {}                       # tag do canal nos primeiros segundos ({} = padrão; false = sem)
+intro: Introdução             # nome do primeiro capítulo (0:00) na lista do YouTube
+
+capitulos: []
+#  - titulo: Agentes na prática
+#    em: "vamos para a prática"
+
+graficos: []
+#  - tipo: palavra_chave
+#    em: "dois milhões"
+#    props: {label: Custo estimado, titulo: "US$ 2 milhões", sub: só em salário, dinheiro: true}
+#  - tipo: lista
+#    em: "três sinais"
+#    passos_em: ["tarefa longa", "vários arquivos", "rodar os testes"]
+#    props: {titulo: Quando eu vou de agente, itens: [Tarefa longa, Vários arquivos, Rodar testes]}
+
+enfases: []                   # punch-in seco na palavra; ~1 a cada 30–40 s, nunca duas seguidas
+#  - em: "nunca"
+
+telas: []                     # janelas em que a gravação de tela ocupa o quadro (precisa fontes.tela)
+#  - em: "abre o terminal"
+#    ate: "voltando aqui"
+#    webcam: inferior_direito  # inferior_direito · inferior_esquerdo · superior_direito · superior_esquerdo · nenhuma
+
+revelacao: null               # {em: "..."}: riser com o pico na palavra. No máximo 1 por vídeo
+
+musica: []                    # uma faixa por capítulo, em ordem (a 1ª é da introdução)
+#  - bruto/musica/intro.mp3

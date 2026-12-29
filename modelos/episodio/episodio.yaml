@@ -1,0 +1,36 @@
+# O que o vídeo É. O que acontece nele (gráficos, capítulos) fica no spec.yaml.
+titulo: "{{titulo}}"
+formato: {{formato}}          # longo (câmera) · avatar (HeyGen + ElevenLabs) · reels (vertical) · reels-avatar (Avatar 6 vertical)
+
+fontes:
+  camera: {{camera}}          # filmagem principal (ou o vídeo do avatar). Caminho relativo a esta pasta
+  tela: {{tela}}              # gravação de tela separada (OBS), para as janelas `telas` do spec
+  tela_atraso_s: 0.0          # quanto a tela está adiantada (+) em relação à câmera
+  voz_limpa: {{voz}}          # voz limpa da câmera, ou relógio mestre da narração no reels-avatar
+
+trecho: {{trecho}}            # [ini, fim] em segundos da fonte: só este pedaço (reels, teste)
+cor: {{cor}}                  # rec709 (preset do canal) · nenhuma (avatar de IA, que já vem tratado)
+destaque: principal           # principal (Vermelho Turbo) · alternativo (Elétrico Claro, o vídeo inteiro)
+
+transcricao:
+  motor: auto                 # auto: Scribe do ElevenLabs se houver chave, senão Parakeet local · scribe · parakeet
+  termos: []                  # nomes que o Scribe tem de acertar (keyterms): [Claude Code, Anthropic, MCP]. Custa +20%
+
+decupagem:
+  modo: null                  # null = automático (takes no longo/reels, respiros no avatar)
+  manter: []                  # ids de frases que a decupagem tirou e devem ficar (veja trabalho/decupagem.md)
+  tirar: []                   # cortes editoriais, em ordem de fala, ancorados no que foi dito:
+  #  - "tipo assim, sabe"                         um trecho literal
+  #  - {de: "falando nisso", ate: "voltando"}     do começo de `de` ao fim de `ate`
+
+camera:
+  teto: auto                  # zoom máximo; auto = recorte nunca menor que 864 linhas
+
+legenda:
+  queimar: null               # null = só no reels; true para queimar também no longo
+
+saida:
+  resolucao: auto             # auto (1440p para filmagem 1080p, 2160p para 4K) · 1080p · 1440p · 2160p
+  prores: false               # true = também grava os gráficos em ProRes 4444 com alfa, para o Resolve
+
+correcoes: []                 # além de marca/correcoes.yaml. Ex.: - {de: "\\bjonas\\b", para: "Jonas"}

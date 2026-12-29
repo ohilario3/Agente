@@ -1,0 +1,30 @@
+# Só para episodio.yaml com formato: reels-avatar. Veja formatos/reels-avatar.md.
+# Cada troca de cena (do 2º quadro em diante) ganha um whoosh suave automático
+# (audio.sfx.cena_avatar).
+tag: false
+graficos: []
+musica: []
+
+cenas_avatar: []
+#  - inicio: true
+#    tipo: dividida_avatar
+#    avatar: bruto/avatar/bloco1-horizontal.mp4
+#    painel: bruto/cenas/gancho.mp4
+#    origem: captura_real
+#  - em: "vamos abrir o chat"
+#    tipo: ilustracao
+#    painel: bruto/cenas/chat.mp4
+#    origem: hyperframes
+#    antecipa_s: 0.1                        # opcional: corta no silêncio antes da frase (até 0,3)
+#    sons: [{som: clique, aos_s: 1.2}]      # opcional: só ação visível; tempo desde o início da cena
+#  - em: "agora me conta"
+#    tipo: dividida_avatar
+#    avatar: bruto/avatar/bloco3-horizontal.mp4
+#    painel: bruto/cenas/fechamento.png
+#    origem: kit_nolan
+#  - em: "e você ainda paga"
+#    tipo: camera_quadrada                  # take 9:16 num quadrado sobre a ilustração cheia
+#    avatar: bruto/avatar/bloco4-vertical.mp4
+#    janela: {x: 340, y: 800, lado: 560, recorte: [190, 640, 720], de_x: 90}   # px, fora da zona morta; recorte é do take
+#    painel: bruto/cenas/pergunta.mp4
+#    origem: hyperframes
