@@ -10,7 +10,7 @@ já estudadas: **não estude as aulas de novo**. As regras de execução, com n�
 [docs/manhas.md](../../../docs/manhas.md); leia antes do primeiro episódio. Se uma regra daqui
 bater de frente com o `tokens.json` ou um guia de `formatos/`, vale o projeto.
 
-A marca no fim de cada regra diz de onde ela saiu: `[quadros+legenda]`, `[legenda]` ou `[enunciado]`
+A marca no fim de cada regra diz de onde ela saiu: `[quadros+legenda]`, `[quadros]`, `[legenda]` ou `[enunciado]`
 (só o resumo da aula, ela não foi aberta). Você não ouviu nenhuma delas.
 
 ## Ritmo e história
@@ -24,11 +24,11 @@ A marca no fim de cada regra diz de onde ela saiu: `[quadros+legenda]`, `[legend
 ## Movimento e foco
 
 6. **Som chama antes da câmera** (06, [enunciado](https://www.youtube.com/watch?v=FZS0olGLPIw&t=65s)). Um som começa e só então a câmera vira. *Não use* em corte comum. *Confira:* o som começa antes do primeiro quadro do movimento?
-7. **Match cut** (07, [enunciado](https://www.youtube.com/watch?v=CWb6ldBOhNE&t=184s)). A forma principal fica no mesmo ponto e tamanho dos dois lados do corte. *Não use* se precisar deformar a imagem. *Confira:* sobreponha o último quadro de A e o primeiro de B.
+7. **Match cut** (07, [quadros](https://www.youtube.com/watch?v=CWb6ldBOhNE&t=184s)). A forma principal fica no mesmo ponto e tamanho dos dois lados do corte; acerte posição e escala de cada plano. Vale também para uma sequência de planos curtíssimos com objetos de mesmo formato. *Não use* se precisar deformar a imagem. *Confira:* sobreponha o último quadro de A e o primeiro de B.
 8. **Acelerar e frear** (08, [enunciado](https://www.youtube.com/watch?v=rLU8DswsFwc&t=172s)). Os dois lados do corte na mesma velocidade; depois desacelere até o título. *Não use* em fala explicativa. *Confira:* quadro a quadro, o deslocamento não dá salto no corte e o título pousa parado.
-9. **Trocar com flash** (09, [enunciado](https://www.youtube.com/watch?v=XWalJh17XPQ&t=248s)). Na luz, o rosto ou objeto ainda aparece de leve. *Não use* como enfeite ou repetido (incomoda a vista). *Confira:* o quadro mais claro ainda tem forma reconhecível.
+9. **Trocar com flash** (09, [quadros](https://www.youtube.com/watch?v=XWalJh17XPQ&t=248s)). Na luz, o rosto ou objeto ainda aparece de leve: uma camada clara sobe por poucos quadros entre os dois planos e desce. *Não use* como enfeite ou repetido (incomoda a vista). *Confira:* o quadro mais claro ainda tem forma reconhecível.
 10. **Alinhar antes e depois** (10, [enunciado](https://www.youtube.com/watch?v=tsGB-DIwZbo&t=316s)). Mesmo contorno nos dois estados, para parecer um objeto que mudou. *Não use* para coisas diferentes. *Confira:* sobreponha os contornos.
-11. **Apontar com a cor** (11, [legenda](https://www.youtube.com/watch?v=RNwucCAbc-Q&t=186s)). Baixe as cores em volta e devolva força a uma só. *Não use* em pele, boca ou produto cuja cor precisa ser fiel. *Confira:* em miniatura, o olho vai para o ponto certo?
+11. **Apontar com a cor** (11, [quadros+legenda](https://www.youtube.com/watch?v=RNwucCAbc-Q&t=186s)). Baixe as cores em volta e devolva força a uma só. *Não use* em pele, boca ou produto cuja cor precisa ser fiel. *Confira:* em miniatura, o olho vai para o ponto certo?
 
 ## Som
 
