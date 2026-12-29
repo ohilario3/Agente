@@ -10,7 +10,6 @@ obrigatório; o arquivo solto não se redistribui, por isso não está neste rep
 from __future__ import annotations
 
 import hashlib
-import subprocess
 import tempfile
 import urllib.request
 from pathlib import Path
@@ -40,7 +39,7 @@ def main() -> None:
                 raise SystemExit(f"{origem}.mp3 não é o arquivo esperado; nada foi trocado.")
             mp3, wav = Path(tmp) / f"{nome}.mp3", Path(tmp) / f"{nome}.wav"
             mp3.write_bytes(dados)
-            subprocess.run([ffmpeg(), "-v", "error", "-y", "-i", str(mp3), "-ar", "48000", "-ac", "2", "-c:a", "pcm_s24le", str(wav)], check=True)
+            ffmpeg("-v", "error", "-i", str(mp3), "-ar", "48000", "-ac", "2", "-c:a", "pcm_s24le", str(wav))
             prontos.append(wav)
         for wav in prontos:
             (RAIZ / "assets" / "sfx" / wav.name).write_bytes(wav.read_bytes())
